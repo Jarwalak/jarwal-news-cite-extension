@@ -1,14 +1,41 @@
-<!doctype html><meta charset=utf-8>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jarwal News | Cite a Story</title>
 <style>
-body{width:330px;margin:0;padding:20px;color:#142442;font:14px/1.5 system-ui}header{font:bold 26px Georgia;border-bottom:3px solid #1649cd;padding-bottom:10px}small{float:right;font:12px system-ui;margin-top:9px}label{display:block;margin:14px 0 5px;font-weight:600}input,textarea,button{font:inherit;border:1px solid #bac8df;padding:9px;border-radius:6px;box-sizing:border-box;width:100%}textarea{background:#f3f6fc;resize:vertical}button{background:#1649cd;color:white;cursor:pointer;font-weight:bold;margin-top:8px}select{float:right}p{margin:9px 0;color:#425579}a{color:#1649cd}
+body{width:330px;margin:0;padding:20px;color:#142442;font:14px/1.5 system-ui,sans-serif}
+header{font:bold 26px Georgia,serif;border-bottom:3px solid #1649cd;padding-bottom:10px}
+small{float:right;font:12px system-ui,sans-serif;margin-top:9px}
+label{display:block;margin:14px 0 5px;font-weight:600}
+input,textarea,button{font:inherit;border:1px solid #bac8df;padding:9px;border-radius:6px;box-sizing:border-box;width:100%}
+textarea{background:#f3f6fc;resize:vertical}
+button{background:#1649cd;color:#fff;cursor:pointer;font-weight:bold;margin-top:8px}
+button:disabled{background:#8fa8d8;cursor:not-allowed}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #1649cd;outline-offset:2px}
+select{float:right;font:inherit}
+p{margin:9px 0;color:#425579}
+a{color:#1649cd}
 </style>
+</head>
+<body>
 <header><small>CITE A STORY</small>Jarwal News</header>
-<p id="note" role="status"></p>
-<label for="url">Source URL</label><input id="url" type="url">
-<label for="title">Link text</label><input id="title" value="Jarwal News">
-<label for="out"><select aria-label="Format"><option>HTML</option><option>Markdown</option><option>URL</option></select>Preview</label>
-<textarea id="out" readonly rows="4"></textarea>
-<button>Copy HTML</button>
+<p id="note" role="status" aria-live="polite"></p>
+<label for="url">Source URL</label>
+<input id="url" type="url" placeholder="https://jarwalnews.com/story-slug/" autocomplete="off" spellcheck="false">
+<label for="title">Link text</label>
+<input id="title" type="text" value="Jarwal News" autocomplete="off">
+<label for="out">Preview
+  <select id="format" aria-label="Citation format">
+    <option>HTML</option>
+    <option>Markdown</option>
+    <option>URL</option>
+  </select>
+</label>
+<textarea id="out" readonly rows="4" aria-label="Citation preview"></textarea>
+<button id="copy" type="button">Copy HTML</button>
 <p>Publish the link on another website to credit the source.</p>
-<a href="https://jarwalnews.com/" target="_blank" rel="noopener">Find a story ↗</a>
+<a href="https://jarwalnews.com/" target="_blank" rel="noopener noreferrer">Find a story ↗</a>
 <script src="popup.js"></script>
+</body>
+</html>
